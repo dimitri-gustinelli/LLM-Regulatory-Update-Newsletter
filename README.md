@@ -1,4 +1,4 @@
-# Implementation of AI agents for the IRRBB regulatory update monitoring and newsletter generation 
+# Implementation of multiagent AI workflow for the IRRBB regulatory update monitoring and newsletter generation 
 
 The notebook shows how AI can support regulatory monitoring and impact assessment in banking risk management, particularly for treasury, ALM, IRRBB and regulatory compliance teams. The workflow compares individual provisions against an existing regulatory knowledge base (KB) to distinguish substantive amendments from renumbering and formatting changes. It combines web scraping, semantic retrieval and large language models (LLMs) to identify changes in banking regulation and generate practitioner-oriented newsletters with article-level references.
 
