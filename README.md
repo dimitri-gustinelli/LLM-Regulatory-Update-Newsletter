@@ -115,7 +115,7 @@ API keys (secret keys) are obtained here: https://platform.openai.com/api-keys
 
 Choose the `MODEL_NAME` among models available on https://developers.openai.com/api/docs/models
 
-**Do not commit `config.json` or API credentials to GitHub.** 
+Unless you are willing to share your API tokens with the community, **do not commit `config.json` or API credentials to GitHub.** 
 
 ### Execution
 
