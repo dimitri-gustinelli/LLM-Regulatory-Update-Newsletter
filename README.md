@@ -99,10 +99,11 @@ Two excluded pairs were flagged as changes. The notebook's subsequent inspection
 - Internet access for BIS publications, the embedding model and LLM API calls.
 - An OpenAI API key and endpoint with access to a compatible chat-completions model.
 - A pre-amendment Basel Framework PDF containing SRP31, SRP98 and DIS70, saved in the notebook's working directory as `basel-framework-IRRBB-SRP31-SRP98-DIS70.pdf`.
+- A local `config.json` file in the notebook's working directory
 
 ### API configuration
 
-Create a local `config.json` file in the notebook's working directory:
+Create a local `config.json` file in the notebook's working directory. Copy paste the content of below ceil in the `config.json` file:
 
 ```json
 {
